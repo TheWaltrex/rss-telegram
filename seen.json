@@ -1,5 +1,6 @@
 {
  "https://elchapuzasinformatico.com/feed/": [
+  "https://elchapuzasinformatico.com/?p=683336",
   "https://elchapuzasinformatico.com/?p=683313",
   "https://elchapuzasinformatico.com/?p=683342",
   "https://elchapuzasinformatico.com/?p=683280",
@@ -298,8 +299,7 @@
   "https://elchapuzasinformatico.com/?p=680370",
   "https://elchapuzasinformatico.com/?p=680327",
   "https://elchapuzasinformatico.com/?p=680323",
-  "https://elchapuzasinformatico.com/?p=680312",
-  "https://elchapuzasinformatico.com/?p=680352"
+  "https://elchapuzasinformatico.com/?p=680312"
  ],
  "https://blog.elhacker.net/feeds/posts/default": [
   "tag:blogger.com,1999:blog-2395018477846702466.post-8712455478365122739",
@@ -603,5 +603,7 @@
   "tag:blogger.com,1999:blog-2395018477846702466.post-9047206987168060800",
   "tag:blogger.com,1999:blog-2395018477846702466.post-1753714458178290782"
  ],
- "_enlaces": []
+ "_enlaces": [
+  "elchapuzasinformatico.com/2026/12/samsung-y-sk-hynix-contratos-suministro-memoria-2037"
+ ]
 }

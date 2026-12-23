@@ -12,6 +12,10 @@ Se ejecuta cada 5 minutos gracias a una tarea de [cron-job.org](https://console.
 
 Un feed nuevo se registra en la siguiente ejecución sin publicar nada antiguo; a partir de ahí se publican solo las noticias nuevas. Para quitar un sitio, borra su línea. Las líneas que empiezan por `#` se ignoran.
 
+## Cómo evita los duplicados
+
+Antes de publicar comprueba tres cosas: el identificador de la noticia, su enlace en `seen.json` y los últimos mensajes del propio canal (`t.me/s/ElPatriarcaFEED`). Si la red se corta durante un envío, mira en el canal si el mensaje llegó antes de reintentarlo.
+
 ## Ejecutarlo a mano
 
 Pestaña **Actions** → **RSS a Telegram** → **Run workflow** → **Run workflow**.

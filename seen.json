@@ -1,5 +1,6 @@
 {
  "https://elchapuzasinformatico.com/feed/": [
+  "https://elchapuzasinformatico.com/?p=683629",
   "https://elchapuzasinformatico.com/?p=683620",
   "https://elchapuzasinformatico.com/?p=683611",
   "https://elchapuzasinformatico.com/?p=683603",
@@ -298,8 +299,7 @@
   "https://elchapuzasinformatico.com/?p=680598",
   "https://elchapuzasinformatico.com/?p=680593",
   "https://elchapuzasinformatico.com/?p=679774",
-  "https://elchapuzasinformatico.com/?p=680551",
-  "https://elchapuzasinformatico.com/?p=680558"
+  "https://elchapuzasinformatico.com/?p=680551"
  ],
  "https://blog.elhacker.net/feeds/posts/default": [
   "tag:blogger.com,1999:blog-2395018477846702466.post-4539480979129113871",
@@ -604,6 +604,7 @@
   "tag:blogger.com,1999:blog-2395018477846702466.post-3925232484869190511"
  ],
  "_enlaces": [
+  "elchapuzasinformatico.com/2026/12/winrust-reconstruye-interfaz-windows-11-en-rust",
   "blog.elhacker.net/2026/12/big-tech-contrata-esoterismo-para.html",
   "blog.elhacker.net/2026/12/ciberatacante-aprovecha-firewall.html",
   "blog.elhacker.net/2026/12/que-es-un-proxy-inverso-y-para-que.html",

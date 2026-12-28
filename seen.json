@@ -1,5 +1,6 @@
 {
  "https://elchapuzasinformatico.com/feed/": [
+  "https://elchapuzasinformatico.com/?p=683872",
   "https://elchapuzasinformatico.com/?p=683861",
   "https://elchapuzasinformatico.com/?p=683915",
   "https://elchapuzasinformatico.com/?p=683862",
@@ -298,10 +299,13 @@
   "https://elchapuzasinformatico.com/?p=680851",
   "https://elchapuzasinformatico.com/?p=680820",
   "https://elchapuzasinformatico.com/?p=680804",
-  "https://elchapuzasinformatico.com/?p=680803",
-  "https://elchapuzasinformatico.com/?p=680830"
+  "https://elchapuzasinformatico.com/?p=680803"
  ],
  "https://blog.elhacker.net/feeds/posts/default": [
+  "tag:blogger.com,1999:blog-2395018477846702466.post-6586862173030369155",
+  "tag:blogger.com,1999:blog-2395018477846702466.post-4900461165938905009",
+  "tag:blogger.com,1999:blog-2395018477846702466.post-3090872748117733942",
+  "tag:blogger.com,1999:blog-2395018477846702466.post-8135133082269488070",
   "tag:blogger.com,1999:blog-2395018477846702466.post-6590471578428389329",
   "tag:blogger.com,1999:blog-2395018477846702466.post-6177927660056953523",
   "tag:blogger.com,1999:blog-2395018477846702466.post-3432232141958935034",
@@ -597,13 +601,14 @@
   "tag:blogger.com,1999:blog-2395018477846702466.post-5663645009560799976",
   "tag:blogger.com,1999:blog-2395018477846702466.post-2902317228223548660",
   "tag:blogger.com,1999:blog-2395018477846702466.post-523232964222025751",
-  "tag:blogger.com,1999:blog-2395018477846702466.post-561335570916437416",
-  "tag:blogger.com,1999:blog-2395018477846702466.post-7399404227658119720",
-  "tag:blogger.com,1999:blog-2395018477846702466.post-6026131241373334579",
-  "tag:blogger.com,1999:blog-2395018477846702466.post-8118280185700741952",
-  "tag:blogger.com,1999:blog-2395018477846702466.post-8552666858114511206"
+  "tag:blogger.com,1999:blog-2395018477846702466.post-561335570916437416"
  ],
  "_enlaces": [
+  "blog.elhacker.net/2026/12/patente-de-huawei-sugiere-via-sin-euv.html",
+  "blog.elhacker.net/2026/12/nuevo-malware-de-android-espia-camaras.html",
+  "blog.elhacker.net/2026/12/atacante-de-react2shell-roba-clave.html",
+  "blog.elhacker.net/2026/12/bloodborne-path-tracing-10-la-version.html",
+  "elchapuzasinformatico.com/2026/12/huawei-14-nm-sin-litografia-euv-ni-duv-multipatron-sextuple",
   "blog.elhacker.net/2026/12/matrix-prueba-un-sistema-de-mensajeria.html",
   "blog.elhacker.net/2026/12/ps4-con-jailbreak-alcanza-120-hz-y.html",
   "blog.elhacker.net/2026/12/copilot-y-clipchamp-permitiran-que.html",

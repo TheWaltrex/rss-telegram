@@ -1,5 +1,6 @@
 {
  "https://elchapuzasinformatico.com/feed/": [
+  "https://elchapuzasinformatico.com/?p=683847",
   "https://elchapuzasinformatico.com/?p=683842",
   "https://elchapuzasinformatico.com/?p=683832",
   "https://elchapuzasinformatico.com/?p=683813",
@@ -298,10 +299,12 @@
   "https://elchapuzasinformatico.com/?p=680830",
   "https://elchapuzasinformatico.com/?p=680784",
   "https://elchapuzasinformatico.com/?p=680811",
-  "https://elchapuzasinformatico.com/?p=680788",
-  "https://elchapuzasinformatico.com/?p=680783"
+  "https://elchapuzasinformatico.com/?p=680788"
  ],
  "https://blog.elhacker.net/feeds/posts/default": [
+  "tag:blogger.com,1999:blog-2395018477846702466.post-4812962871511669123",
+  "tag:blogger.com,1999:blog-2395018477846702466.post-2085920346002802430",
+  "tag:blogger.com,1999:blog-2395018477846702466.post-7170524436322102818",
   "tag:blogger.com,1999:blog-2395018477846702466.post-8781679742854588103",
   "tag:blogger.com,1999:blog-2395018477846702466.post-190499747210433125",
   "tag:blogger.com,1999:blog-2395018477846702466.post-5682873810660934269",
@@ -598,12 +601,13 @@
   "tag:blogger.com,1999:blog-2395018477846702466.post-3732892094682317989",
   "tag:blogger.com,1999:blog-2395018477846702466.post-3321278630340778312",
   "tag:blogger.com,1999:blog-2395018477846702466.post-6216550824430821295",
-  "tag:blogger.com,1999:blog-2395018477846702466.post-3416875155553325853",
-  "tag:blogger.com,1999:blog-2395018477846702466.post-3334498680043066573",
-  "tag:blogger.com,1999:blog-2395018477846702466.post-2511343111127728190",
-  "tag:blogger.com,1999:blog-2395018477846702466.post-2302339776775558783"
+  "tag:blogger.com,1999:blog-2395018477846702466.post-3416875155553325853"
  ],
  "_enlaces": [
+  "blog.elhacker.net/2026/12/chips-de-ia-de-nvidia-ocuparian-hasta.html",
+  "blog.elhacker.net/2026/12/acceden-la-nube-de-samsung-electronics.html",
+  "blog.elhacker.net/2026/12/ataques-sitios-de-wordpress-con-15-mil.html",
+  "elchapuzasinformatico.com/2026/12/agentes-ia-cansados-humanos",
   "blog.elhacker.net/2026/12/ciberataque-contra-el-gigante-de-las.html",
   "blog.elhacker.net/2026/12/microsoft-no-concreta-fecha-para.html",
   "blog.elhacker.net/2026/12/precios-de-los-intel-core-ultra-9-4970k.html",

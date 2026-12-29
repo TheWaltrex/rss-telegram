@@ -1,5 +1,7 @@
 {
  "https://elchapuzasinformatico.com/feed/": [
+  "https://elchapuzasinformatico.com/?p=684042",
+  "https://elchapuzasinformatico.com/?p=684060",
   "https://elchapuzasinformatico.com/?p=684046",
   "https://elchapuzasinformatico.com/?p=684058",
   "https://elchapuzasinformatico.com/?p=684023",
@@ -297,9 +299,7 @@
   "https://elchapuzasinformatico.com/?p=681003",
   "https://elchapuzasinformatico.com/?p=680978",
   "https://elchapuzasinformatico.com/?p=680982",
-  "https://elchapuzasinformatico.com/?p=681009",
-  "https://elchapuzasinformatico.com/?p=680970",
-  "https://elchapuzasinformatico.com/?p=680994"
+  "https://elchapuzasinformatico.com/?p=681009"
  ],
  "https://blog.elhacker.net/feeds/posts/default": [
   "tag:blogger.com,1999:blog-2395018477846702466.post-3141833595024595711",
@@ -604,6 +604,8 @@
   "tag:blogger.com,1999:blog-2395018477846702466.post-1397951159234178508"
  ],
  "_enlaces": [
+  "elchapuzasinformatico.com/2026/12/nvidia-rtx-5070-gpu-gb203-temperaturas-overclocking-shaders-desbloqueables",
+  "elchapuzasinformatico.com/2026/12/asrock-placas-base-z990-intel-nova-lake-s-modelos",
   "blog.elhacker.net/2026/12/rtx-3090-compila-kernel-de-linux-49.html",
   "elchapuzasinformatico.com/2026/12/ia-claude-pone-en-duda-el-cambio-climatico",
   "blog.elhacker.net/2026/12/onlyoffice-presenta-agent-skills-la-ia.html",

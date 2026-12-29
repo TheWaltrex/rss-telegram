@@ -1,5 +1,6 @@
 {
  "https://elchapuzasinformatico.com/feed/": [
+  "https://elchapuzasinformatico.com/?p=684079",
   "https://elchapuzasinformatico.com/?p=684088",
   "https://elchapuzasinformatico.com/?p=684042",
   "https://elchapuzasinformatico.com/?p=684060",
@@ -298,8 +299,7 @@
   "https://elchapuzasinformatico.com/?p=681032",
   "https://elchapuzasinformatico.com/?p=681037",
   "https://elchapuzasinformatico.com/?p=681003",
-  "https://elchapuzasinformatico.com/?p=680978",
-  "https://elchapuzasinformatico.com/?p=680982"
+  "https://elchapuzasinformatico.com/?p=680978"
  ],
  "https://blog.elhacker.net/feeds/posts/default": [
   "tag:blogger.com,1999:blog-2395018477846702466.post-3760212850602289211",
@@ -604,6 +604,7 @@
   "tag:blogger.com,1999:blog-2395018477846702466.post-3246314257962372247"
  ],
  "_enlaces": [
+  "elchapuzasinformatico.com/2026/12/anthropic-recopila-informacion-pc-portatiles-usuarios-claude",
   "blog.elhacker.net/2026/12/moore-threads-lanza-una-gpu-gaming-con.html",
   "blog.elhacker.net/2026/12/openssh-107-apuesta-por-la-criptografia.html",
   "elchapuzasinformatico.com/2026/12/intel-jay-shader-compiler-rendimiento-gpu",

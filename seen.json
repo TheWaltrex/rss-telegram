@@ -1,5 +1,6 @@
 {
  "https://elchapuzasinformatico.com/feed/": [
+  "https://elchapuzasinformatico.com/?p=684206",
   "https://elchapuzasinformatico.com/?p=684195",
   "https://elchapuzasinformatico.com/?p=684201",
   "https://elchapuzasinformatico.com/?p=684192",
@@ -298,10 +299,10 @@
   "https://elchapuzasinformatico.com/?p=681141",
   "https://elchapuzasinformatico.com/?p=681059",
   "https://elchapuzasinformatico.com/?p=681090",
-  "https://elchapuzasinformatico.com/?p=681028",
-  "https://elchapuzasinformatico.com/?p=681104"
+  "https://elchapuzasinformatico.com/?p=681028"
  ],
  "https://blog.elhacker.net/feeds/posts/default": [
+  "tag:blogger.com,1999:blog-2395018477846702466.post-1997424116776905872",
   "tag:blogger.com,1999:blog-2395018477846702466.post-1002323417142743153",
   "tag:blogger.com,1999:blog-2395018477846702466.post-4108301467470966119",
   "tag:blogger.com,1999:blog-2395018477846702466.post-6527201362526486286",
@@ -600,10 +601,11 @@
   "tag:blogger.com,1999:blog-2395018477846702466.post-1058599230809349648",
   "tag:blogger.com,1999:blog-2395018477846702466.post-6245613094074876226",
   "tag:blogger.com,1999:blog-2395018477846702466.post-3956076426387787866",
-  "tag:blogger.com,1999:blog-2395018477846702466.post-1214318644143910726",
-  "tag:blogger.com,1999:blog-2395018477846702466.post-8850492055697144608"
+  "tag:blogger.com,1999:blog-2395018477846702466.post-1214318644143910726"
  ],
  "_enlaces": [
+  "blog.elhacker.net/2026/12/fallo-de-26-anos-en-glibc-de-linux.html",
+  "elchapuzasinformatico.com/2026/12/intel-cip-escrituras-ssd",
   "blog.elhacker.net/2026/12/vulnerabilidad-critica-en-laravel.html",
   "blog.elhacker.net/2026/12/filtracion-de-copias-de-seguridad-y.html",
   "elchapuzasinformatico.com/2026/12/intel-core-ultra-7-4850k-crossmark-2",
